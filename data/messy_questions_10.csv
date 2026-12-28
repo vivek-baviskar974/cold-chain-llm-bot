@@ -1,0 +1,11 @@
+﻿id,question,correct_answer,document,pdf_page,search_words,my_check
+M01,reefer stoped working wat do i do,"Hold the food, check temperatures, record it and let a qualified person decide.",fda_rule_current,7,qualified individual,
+M02,okra temp??,45 to 50°F (7 to 10°C).,usda_handbook,81,Okra,
+M03,carrot humidity how much,98 to 100 percent.,usda_handbook,66,98 to 100,
+M04,"frozen food came, what temp ok to receive",-18°C or below.,fssai_schedule4,11,Receiving temperature of frozen,
+M05,milk cooling how many degree if collected daily,6°C or below.,codex_milk,19,collected on a daily basis,
+M06,can i put cantaloupe n leafy greens same truck,No. Cantaloupes give off ethylene and leafy greens are sensitive to it.,usda_handbook,65,leafy greens,
+M07,"trailer is hot, load chilled stuff direct ok?",No. Precool the trailer before loading.,usda_handbook,41,Trailers should be precooled,
+M08,"cooked food hot, keep at wat temp",At least 60°C.,fssai_schedule4,44,at least 60,
+M09,parcel delivery company also carrier or not,No. A parcel delivery service is not counted as a carrier.,fda_rule_current,4,parcel delivery,
+M10,reefer freight rate per km pls,Not in the documents. The bot should say so.,none,,,
