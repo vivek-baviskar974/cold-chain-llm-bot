@@ -1,7 +1,7 @@
 ﻿id,question,correct_answer,document,pdf_page,search_words,my_check
 Q01,What share of domestic fresh fruit and vegetable shipments are unitized on pallets?,"Between 75% and 90%, depending on the commodity and growing area.",usda_handbook,52,75% to 90%,
 Q02,Which vegetable and fruit does the handbook name as permanently injured by just one slight freezing?,Potatoes and tomatoes.,usda_handbook,30,only one slight freezing,
-Q03,What temperature and humidity are recommended for carrying fresh poultry?,28 to 32°F (-2.2 to 0.0°C) and 85 to 90% relative humidity.,usda_handbook,102,Poultry 28 to 32,
+Q03,What temperature and humidity are recommended for carrying fresh poultry?,"Either handbook range: 28 to 32°F (-2.2 to 0.0°C) with 85 to 90% humidity (p.102), or 26 to 34°F (-3 to 1°C) with 90 to 95% humidity (p.104).",usda_handbook,102,Poultry 28 to 32,
 Q04,Below what temperature must fresh-cut fruits and vegetables be handled at all times?,Below 41°F (5°C).,usda_handbook,71,below 41°F,
 Q05,"Can head lettuce be cooled properly during transit, and what should be done at loading?",No. Take several pulp temperatures during loading to confirm it is near the transport temperature.,usda_handbook,77,cannot be adequately cooled,
 Q06,Which strong-odour products should not be shipped in the same load as fresh meat?,"Fish, apples, citrus, pineapples and onions.",usda_handbook,103,strong odor-producing,
