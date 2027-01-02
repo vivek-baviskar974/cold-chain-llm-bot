@@ -1,0 +1,11 @@
+doc_id,filename,title,year,jurisdiction,scope_tags,original_total_pages,kept_pages_count,kept_ranges,dropped_summary,has_tables,notes
+in_fssai_schedule4,in_fssai_schedule4_2026.pdf,FSSAI Schedule 4,2026,India,milk;poultry;hygiene,77,,,,,Regulation. Printed 04.12.2026 - confirm date
+in_fssai_poultry,in_fssai_fsms_poultry.pdf,FSSAI FSMS Guidance - Poultry,2018,India,poultry,94,,,,,Guidance
+in_fssai_milk,in_fssai_fsms_milk.pdf,FSSAI FSMS Guidance - Milk,2018,India,milk,97,,,,,Guidance
+in_fssai_fv,in_fssai_fsms_fruits_veg.pdf,FSSAI FSMS Guidance - Fruits and Vegetables,,India,produce,126,,,,,Guidance. No mention of grapes found
+in_fssai_fostac,in_fssai_fostac_storage_transport.pdf,FoSTaC Storage and Transport Manual,,India,transport,51,,,,,Training guidance
+in_nccd_2026,in_nccd_eg_mss_2026.pdf,NCCD Engineering Guidelines,2026,India,grapes;cold_chain,385,,,,,Engineering reference
+intl_codex_cxc1,intl_codex_cxc1_hygiene.pdf,Codex CXC 1 General Principles of Food Hygiene,2023,International,hygiene,60,,,,,Code
+intl_codex_cxc57,intl_codex_cxc57_milk.pdf,Codex CXC 57 Milk and Milk Products,,International,milk,33,,,,,Code. Check edition year
+intl_codex_cxc47,intl_codex_cxc47_bulk.pdf,Codex CXC 47 Bulk Food Transport,,International,transport,6,,,,,Code. Check edition year
+us_usda_ah66,us_usda_ah66.pdf,USDA Agriculture Handbook 66,2016,US,grapes,792,,,,,Technical reference - not law
